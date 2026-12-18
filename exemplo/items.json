@@ -1,0 +1,34 @@
+{
+  "items": [
+    {
+      "name": "Rooftop solar",
+      "value": 6,
+      "secondary": 18
+    },
+    {
+      "name": "Community solar",
+      "value": 120,
+      "secondary": 21
+    },
+    {
+      "name": "Small wind turbine",
+      "value": 10,
+      "secondary": 28
+    },
+    {
+      "name": "Micro hydro",
+      "value": 15,
+      "secondary": 52
+    },
+    {
+      "name": "Solar + storage",
+      "value": 8,
+      "secondary": 24
+    },
+    {
+      "name": "Agri-voltaics",
+      "value": 80,
+      "secondary": 19
+    }
+  ]
+}
